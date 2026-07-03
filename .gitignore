@@ -1,0 +1,35 @@
+# Compiled C/C++ object files and binaries
+*.o
+*.obj
+*.dll
+*.lib
+*.exp
+*.exe
+obj/
+
+# Python caching and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Editor and IDE configurations
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Environment and sensitive information
+.env
+.env.local
+.env.*.local
+secrets.json
+
+# Operating System files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
